@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>form design</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+ 
+  <div class="con">
+    <div class="main">
+      <div class="right">
+
+        <form action="" id="log">
+          <h1><span class="lo">Lo</span>gin</h1>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill=" #7c2ae8 " class="bi bi-envelope"
+            viewBox="0 0 16 16">
+            <path
+              d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z" />
+          </svg>
+          <label for="main">Enter your email</label> 
+          <input type="text" name="hekk" id="main"><br>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#7c2ae8" class="bi bi-lock-fill"
+            viewBox="0 0 16 16">
+            <path
+              d="M8 1a2 2 0 0 1 2 2v4H6V3a2 2 0 0 1 2-2m3 6V3a3 3 0 0 0-6 0v4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2" />
+          </svg>
+          <label for="mains">Enter your password</label>
+          <input type="password" id="mains"><br>
+          <a href="#" class="forgot">Forgot password?</a><br>
+          <input type="submit" value="Login"onclick="return validation()"  class="SUBMIT" ><br>
+        
+          <p>Don't have an account?<a href="#" class="sign" onclick="return password()">signup now</a> </p>
+        </form>
+      </div>
+      <div class="left">
+
+        <b class="picheading"> Every new friend is a <span class="picspan">new adventure.</span> <br><span
+            class="picspan2">let’s get connected</span></b>
+
+      </div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+
+</html>
